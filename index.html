@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Merchant Partners — Екосистема</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Telegram WebApp JS -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <!-- Background Canvas for Interactive Thick Ribbon Waves -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- Dark Crimson Gradient Glows -->
+    <div class="glow-spot spot-1"></div>
+    <div class="glow-spot spot-2"></div>
+    
+    <!-- Main App Container -->
+    <main class="app-container">
+        
+        <!-- Header -->
+        <header class="main-header">
+            <div class="header-logo">
+                <span class="header-title">Merchant <span class="accent-text">Partners</span></span>
+            </div>
+        </header>
+
+        <!-- Content Feed (Single scrollable layout) -->
+        <div class="content-feed">
+            
+            <!-- SECTION 1: HERO / WELCOME -->
+            <section class="feed-section reveal-el">
+                <div class="hero-brand">
+                    <div class="logo-text-wrapper">
+                        <h1 class="mpf-logo">Merchant Partners</h1>
+                        <div class="logo-subline">franchise</div>
+                    </div>
+                    <p class="brand-subtitle">Екосистема</p>
+                </div>
+                
+                <div class="capsule-card intro-card">
+                    <p class="intro-accent">Готова інфраструктура для вашого цифрового старту.</p>
+                    <p class="intro-body">Гортайте вниз, щоб дізнатися деталі роботи нашої платформи.</p>
+                </div>
+
+                <div class="scroll-arrow-wrapper">
+                    <span class="scroll-label">Гортайте</span>
+                    <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 5V19M12 19L19 12M12 19L5 12" stroke="#d41115" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- SECTION 2: THE ECOSYSTEM -->
+            <section class="feed-section reveal-el">
+                <div class="section-title-box">
+                    <span class="pain-hook">Втомився від низького доходу?</span>
+                    <h2>Наша <span class="gradient-text">Платформа</span></h2>
+                </div>
+                
+                <div class="capsule-card">
+                    <p><strong>Merchant Partners</strong> — це комплексний технічний інструмент, розроблений для швидкого запуску бізнесу в Telegram.</p>
+                    <p>Ми надаємо готові автоматизовані воронки продажів, підключаємо платіжні системи та надаємо доступ до перевірених продуктів.</p>
+                </div>
+            </section>
+
+            <!-- SECTION 3: AUTOMATED FUNNEL -->
+            <section class="feed-section reveal-el">
+                <div class="section-title-box">
+                    <span class="pain-hook">Набридло робити все вручну?</span>
+                    <h2>Автоматична <span class="gradient-text">Воронка</span></h2>
+                </div>
+
+                <div class="capsule-card">
+                    <p>Кожен партнер отримує власного <strong>Telegram-бота</strong>, що інтегрується у його канал та працює в автономному режимі.</p>
+                    <ul class="capsule-list">
+                        <li>Цілодобовий прийом замовлень 24/7</li>
+                        <li>Безпечний та швидкий прийом оплати</li>
+                        <li>Автоматична видача придбаних послуг</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- SECTION 4: NICHES -->
+            <section class="feed-section reveal-el">
+                <div class="section-title-box">
+                    <span class="pain-hook">Не знаєш, який бізнес обрати?</span>
+                    <h2>Напрямки <span class="gradient-text">Заробітку</span></h2>
+                </div>
+
+                <div class="capsule-card">
+                    <p>Ви можете обрати один із перевірених напрямків для запуску бота, або поєднувати їх:</p>
+                    
+                    <div class="inner-capsule">
+                        <h4>💻 Цифрові товари</h4>
+                        <p>Продаж Telegram Premium, Stars, SMM-послуг, ігрової валюти (PUBG, Free Fire) та проксі.</p>
+                    </div>
+                    
+                    <div class="inner-capsule">
+                        <h4>📦 Дропшипінг</h4>
+                        <p>Товарний бізнес із автоматичним оновленням позицій (одяг, аксесуари, парфумерія).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: EDUCATION -->
+            <section class="feed-section reveal-el">
+                <div class="section-title-box">
+                    <span class="pain-hook">Боїшся залишитися без клієнтів?</span>
+                    <h2>Практика та <span class="gradient-text">Супровід</span></h2>
+                </div>
+
+                <div class="capsule-card">
+                    <p>Щоб ваш бот приносив прибуток, ми надаємо детальне <strong>практичне навчання</strong>:</p>
+                    <ul class="capsule-list">
+                        <li>Методи безкоштовного просування</li>
+                        <li>Монтаж відео в CapCut для Reels, Shorts та TikTok</li>
+                        <li>Робота з алгоритмами рекомендацій</li>
+                        <li>Постійна підтримка від кураторів команди</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- SECTION 6: OUR PRODUCTS -->
+            <section class="feed-section reveal-el">
+                <div class="section-title-box">
+                    <span class="pain-hook">Не маєш власного продукту?</span>
+                    <h2>Наші <span class="gradient-text">Товари</span></h2>
+                </div>
+
+                <div class="capsule-card">
+                    <p>Ваш бот буде автоматично укомплектований найбільш затребуваними товарами з миттєвою видачею:</p>
+                    
+                    <ul class="capsule-list product-list-bullets">
+                        <li><strong>Telegram Stars & Premium</strong> — хіти продажів у месенджері</li>
+                        <li><strong>Ігрова валюта</strong> — поповнення PUBG Mobile, Free Fire, Discord Gold</li>
+                        <li><strong>SMM Накрутка</strong> — послуги просування для блогерів</li>
+                        <li><strong>Проксі та ТГ Акаунти</strong> — технічні товари для арбітражників</li>
+                    </ul>
+
+                    <!-- Floating Environment Badges at the bottom of the card -->
+                    <div class="environment-badge-wrapper">
+                        <!-- Telegram Icon -->
+                        <div class="env-badge" title="Telegram">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="#24A1DE"/>
+                                <path d="M5.4 11.6L16.8 7.2C17.3 7 17.8 7.4 17.6 7.9L15.6 17.3C15.5 17.8 15.1 17.9 14.7 17.7L11.3 15.2L9.7 16.8C9.5 17 9.3 17.2 9.3 17.2L9.5 14.5L14.4 10.1C14.6 9.9 14.3 9.8 14.1 10L8 13.8L5.3 13C4.7 12.8 4.7 12.4 5.4 11.6Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <!-- Discord Icon -->
+                        <div class="env-badge" title="Discord">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="12" fill="#5865F2"/>
+                                <path d="M17.8 8.2c-.8-.6-1.7-1-2.7-1.2l-.2.4c1 .3 1.9.8 2.7 1.4-1.2-.6-2.5-1-3.9-1.1-1.1-.1-2.2-.1-3.3 0-1.4.1-2.7.5-3.9 1.1.8-.6 1.7-1.1 2.7-1.4l-.2-.4c-1 .2-1.9.6-2.7 1.2-2.1 3.2-2.6 6.4-2.2 9.5 1.5 1.1 3 1.8 4.5 2.2l.7-1c-.8-.3-1.6-.7-2.3-1.2.3-.2.5-.4.8-.6 2.9 1.4 6 1.4 8.9 0 .3.2.5.4.8.6-.7.5-1.5.9-2.3 1.2l.7 1c1.5-.4 3-1.1 4.5-2.2.4-3.1-.1-6.3-2.2-9.5zM9.5 14c-.8 0-1.4-.7-1.4-1.5s.6-1.5 1.4-1.5 1.4.7 1.4 1.5-.6 1.5-1.4 1.5zm5 0c-.8 0-1.4-.7-1.4-1.5s.6-1.5 1.4-1.5 1.4.7 1.4 1.5-.6 1.5-1.4 1.5z" fill="white"/>
+                            </svg>
+                        </div>
+                        <!-- SMM Icon (Instagram) -->
+                        <div class="env-badge" title="SMM">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#fdf497"/>
+                                        <stop offset="20%" stop-color="#fd5949"/>
+                                        <stop offset="60%" stop-color="#d6249f"/>
+                                        <stop offset="100%" stop-color="#285AEB"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="12" cy="12" r="12" fill="url(#ig-grad)"/>
+                                <rect x="6" y="6" width="12" height="12" rx="3" stroke="white" stroke-width="1.2" fill="none"/>
+                                <circle cx="12" cy="12" r="3" stroke="white" stroke-width="1.2" fill="none"/>
+                                <circle cx="15.5" cy="8.5" r="0.8" fill="white"/>
+                            </svg>
+                        </div>
+                        <!-- Accounts Icon -->
+                        <div class="env-badge" title="Accounts">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="acc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00D2FF"/>
+                                        <stop offset="100%" stop-color="#0066FF"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="12" cy="12" r="12" fill="url(#acc-grad)"/>
+                                <path d="M12 11c1.38 0 2.5-1.12 2.5-2.5S13.38 6 12 6s-2.5 1.12-2.5 2.5S10.62 11 12 11zm0 1.5c-2.33 0-7 1.17-7 3.5V18h14v-2c0-2.33-4.67-3.5-7-3.5z" fill="white"/>
+                            </svg>
+                        </div>
+                        <!-- Proxy Icon (Global network) -->
+                        <div class="env-badge" title="Proxy">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="proxy-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#00FF87"/>
+                                        <stop offset="100%" stop-color="#60EFFF"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="12" cy="12" r="12" fill="url(#proxy-grad)"/>
+                                <circle cx="12" cy="12" r="5" stroke="white" stroke-width="1.2" fill="none"/>
+                                <path d="M4 12h16M12 4v16" stroke="white" stroke-width="0.8" stroke-linecap="round"/>
+                                <path d="M12 6a12 12 0 012.5 6 12 12 0 01-2.5 6 12 12 0 01-2.5-6A12 12 0 0112 6z" stroke="white" stroke-width="0.8" fill="none"/>
+                            </svg>
+                        </div>
+                        <!-- Games Icon -->
+                        <div class="env-badge" title="Games">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="games-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FF416C"/>
+                                        <stop offset="100%" stop-color="#FF4B2B"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="12" cy="12" r="12" fill="url(#games-grad)"/>
+                                <rect x="6" y="8" width="12" height="8" rx="2" stroke="white" stroke-width="1.2" fill="none"/>
+                                <path d="M8.5 12h2M9.5 11v2M14.5 12h.01M16 11.5h.01" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+        
+    </main>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
